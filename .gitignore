@@ -1,0 +1,34 @@
+/dist/
+/bin/
+*.out
+*.test
+
+# Built docs site (tago output) and its cache
+/docs/public/
+/docs/public-pages/
+/docs/public-cf/
+
+*.aki
+*.aki-wal
+*.aki-shm
+.DS_Store
+
+# pprof snapshots DEBUG JMAP writes to the working directory
+aki-heap-*.prof
+
+# periodic CPU/heap profiles the running server writes under ./profiles/
+/profiles/
+
+# committed golden fixtures are the .aki files we do track
+!format/testdata/*.aki
+!pager/testdata/*.aki
+
+# the built server binary at the repo root, anchored so it does not also
+# ignore the cmd/aki source directory
+/aki
+/bin/
+/dist/
+*.test
+*.out
+coverage.out
+/aki
