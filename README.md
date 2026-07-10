@@ -1,5 +1,6 @@
 # aki-v1 (archived)
 
+> [!WARNING]
 > This repository is a faithful snapshot of the original aki: the full Redis command surface (250/250 commands, 100% Redis 7.4 compatible) running on the single-file paged B-tree storage engine, exactly as it worked at the point of the snapshot.
 >
 > Active development has moved to [tamnd/aki](https://github.com/tamnd/aki), which keeps this Redis surface but rewrites the storage engine underneath from first principles (a sharded resident hash index over an append-only hybrid log) for the throughput the B-tree could not reach. This repo is kept as the working reference for the B-tree engine and is not maintained.
